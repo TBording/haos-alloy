@@ -3,7 +3,7 @@
 # since Supervisor 2026.04.0), so FROM is explicit.
 #
 # Pin the multi-arch index digest, not an individual platform digest.
-FROM grafana/alloy:v1.22.0@sha256:9acc2529bc1edb7f5b2bd801dd8334ebc80c158e3a9e5526ecd7c9a273d43189
+FROM grafana/alloy:v1.23.0@sha256:b209f37fad4426ba7ce4bc9911a5b4db3d369502543558845c7d3699fd48fb74
 
 ARG BUILD_ARCH
 ARG BUILD_VERSION=dev
