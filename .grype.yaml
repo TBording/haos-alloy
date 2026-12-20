@@ -15,6 +15,9 @@
 # (--only-fixed); go1.27.2 still predates GO-2026-6809 (fixed in go1.27.3).
 # Re-measured 2026-11-01 on v1.21.3 (go1.27.3): no Critical/High at all, fixed
 # or not; no stdlib findings remain, so GO-2026-6809 is gone.
+# Re-measured 2026-12-20 on v1.23.0 (go1.27.5): no stdlib findings; one High
+# with a fix in the binary, golang.org/x/net v0.63.0 (GO-2026-7051, fixed in
+# v0.64.0). No Alloy release carries v0.64.0 yet, so the ignore stays.
 ignore:
   - package:
       type: go-module
